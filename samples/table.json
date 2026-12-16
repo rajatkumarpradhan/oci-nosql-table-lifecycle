@@ -1,0 +1,12 @@
+{
+  "_comment": "SIMULATED NoSQL table document, hand-written to demo the auditor. Not an export from OCI.",
+  "name": "events",
+  "capacity_mode": "PROVISIONED",
+  "max_read_units": 50,
+  "max_write_units": 50,
+  "max_storage_in_gbs": 25,
+  "ttl_days": 30,
+  "retention_required": true,
+  "is_auto_reclaimable": true,
+  "indexes": [{"name": "by_user", "keys": ["userId"]}]
+}
